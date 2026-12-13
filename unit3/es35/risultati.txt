@@ -1,0 +1,4 @@
+Partita del Sat Dec 12 16:33:54 2026
+
+Giocatore 1: Mattia, Giocatore 2: Ari
+Il vincitore è: Mattia con 4 mosse e un punteggio finale di: 
